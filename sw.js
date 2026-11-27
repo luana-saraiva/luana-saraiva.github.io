@@ -1,4 +1,4 @@
-var CACHE_NAME = 'dcard-luana-saraiva-v01-18';
+var CACHE_NAME = 'dcard-luana-saraiva-v01-19';
 var urlsToCache = [
 	'./',
 	'./index.html',
@@ -51,6 +51,7 @@ var urlsToCache = [
 	'./imgs/luana-saraiva-fotos-previa-03.jpeg',
 	'./imgs/luana-saraiva-foto-de-perfil-xvideos.png',
 	'./imgs/mauricio-jun-ti-v02.png',
+	'./imgs/luana-saraiva-fotos-previa-08.png',
 	'./imgs/luana-saraiva-video-01.mp4'
 ];
 self.addEventListener('install', (event) => {

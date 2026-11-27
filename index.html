@@ -5907,6 +5907,7 @@
 			'./imgs/luana-saraiva-video-thumb-01.png',
 			'./imgs/luana-saraiva-fotos-previa-03.jpeg',
 			'./imgs/luana-saraiva-foto-de-perfil-xvideos.png',
+			'./imgs/luana-saraiva-fotos-previa-08.png',
 			'./imgs/mauricio-jun-ti-v02.png'
         ];
 
@@ -5959,7 +5960,7 @@
 			// Gerencia o temporizador de 10 segundos
 			clearTimeout(tooltipTimeout);
 			if (isOpening) {
-				tooltipTimeout = setTimeout(closeAllTooltips, 10000);
+				tooltipTimeout = setTimeout(closeAllTooltips, 5000);
 			}
 		}
 
@@ -5985,7 +5986,7 @@
 			});
 
 			// Gatilho inicial ao carregar o site (Opcional, atraso elegante)
-			setTimeout(handleTooltipToggle, 1800);
+			//setTimeout(handleTooltipToggle, 1800);
 		});
 	</script>
 	<script>
@@ -7461,6 +7462,7 @@
 						}
 					}
 				],
+				/*
 				luana_privacy: [
 					{
 						id: 1,
@@ -7473,6 +7475,27 @@
 							type: "video",
 							src: "./imgs/luana-saraiva-video-01.mp4",
 							poster: "./imgs/luana-saraiva-video-thumb-01.png",
+							alt: "Luana Saraiva — Conteúdo Exclusivo no Privacy"
+						},
+						cta: {
+							label: "Conhecer o Privacy da Luana",
+							url: "https://service.linkearn.com/linkearn/api/v1/ref/r0pSA3NZ82Y"
+						}
+					}
+				],
+				*/
+				luana_privacy: [
+					{
+						id: 1,
+						avatar: "./imgs/luana-saraiva-foto-de-perfil-redes-sociais.jpg",
+						displayName: "Luana Saraiva",
+						username: "@Luanasaraiva",
+						timestamp: "Exclusivo 🔐",
+						text: "🔐 Curioso para conhecer um lado ainda mais especial da Luana? Descubra conteúdos exclusivos, novidades e momentos reservados para sua comunidade.",
+						media: {
+							type: "image",
+							src: "./imgs/luana-saraiva-fotos-previa-08.png",
+							poster: "",
 							alt: "Luana Saraiva — Conteúdo Exclusivo no Privacy"
 						},
 						cta: {
